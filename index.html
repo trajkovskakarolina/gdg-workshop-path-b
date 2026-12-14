@@ -1,0 +1,436 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karolina Trajkovska — Home</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#973311',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B84A27',
+        'light-on-primary-container': '#FFECE7',
+        'light-secondary': '#884F3E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB59F',
+        'light-on-secondary-container': '#512315',
+        'light-tertiary': '#005C7A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E1F3FF',
+        'light-on-tertiary-container': '#003547',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#241916',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFF8F6',
+        'light-surface-container-low': '#FFF1ED',
+        'light-surface-container': '#FFE9E4',
+        'light-surface-container-high': '#F9E4DE',
+        'light-on-surface': '#241916',
+        'light-on-surface-variant': '#57423C',
+        'light-outline': '#8B716A',
+        'light-outline-variant': '#DEC0B8',
+        'dark-primary': '#FFB59F',
+        'dark-on-primary': '#5E1600',
+        'dark-primary-container': '#B84A27',
+        'dark-on-primary-container': '#FFECE7',
+        'dark-secondary': '#E09A85',
+        'dark-on-secondary': '#512315',
+        'dark-secondary-container': '#6F3B2B',
+        'dark-on-secondary-container': '#FFDBD1',
+        'dark-tertiary': '#7DD1FA',
+        'dark-on-tertiary': '#003547',
+        'dark-tertiary-container': '#004D66',
+        'dark-on-tertiary-container': '#E1F3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#1B110E',
+        'dark-on-background': '#F4DED8',
+        'dark-surface': '#1B110E',
+        'dark-surface-container-lowest': '#160C09',
+        'dark-surface-container-low': '#241916',
+        'dark-surface-container': '#281D1A',
+        'dark-surface-container-high': '#332724',
+        'dark-on-surface': '#F4DED8',
+        'dark-on-surface-variant': '#DEC0B8',
+        'dark-outline': '#A68B83',
+        'dark-outline-variant': '#57423C',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '14px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Recursive"', 'sans-serif'],
+        'body': ['"Recursive"', 'sans-serif'],
+        'label': ['"Recursive"', 'sans-serif'],
+        'code': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', fontWeight: '600' }],
+        'title-md': ['17px', { lineHeight: '24px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'code-sm': ['13px', { lineHeight: '18px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'theme-switch': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'theme-switch': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'theme-switch': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700&amp;family=Recursive:wght@400;500;600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes slow-orbit {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .orbit-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: slow-orbit 48s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .orbit-ring { animation: none; }
+    }
+  </style>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.classList.add('dark');
+        }
+      }
+    })();
+  </script>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased transition-colors duration-theme-switch ease-theme-switch">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Shared Navigation -->
+    <header class="sticky top-0 z-30 border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface transition-colors duration-theme-switch ease-theme-switch">
+      <div class="max-w-5xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="Home.html" class="inline-flex items-center gap-gutter-sm text-light-on-surface dark:text-dark-on-surface hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="text-light-primary dark:text-dark-primary shrink-0">
+            <rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="1.5"></rect>
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"></circle>
+            <path d="M12 3V7M12 17V21M3 12H7M17 12H21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+          </svg>
+          <span data-design-text-token="title-md" class="font-title text-title-md">Karolina Trajkovska</span>
+        </a>
+
+        <div class="flex items-center gap-gutter-md">
+          <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+            <a href="Home.html" aria-current="page" class="font-label text-label-lg text-light-primary dark:text-dark-primary border-b-2 border-light-primary dark:border-dark-primary py-gutter-xs">
+              <span data-design-text-token="label-lg">Home</span>
+            </a>
+            <a href="./projects/Projects.html" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface py-gutter-xs transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Projects</span>
+            </a>
+            <a href="./about/About.html" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface py-gutter-xs transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">About</span>
+            </a>
+          </nav>
+
+          <!-- COMPONENT: button-icon -->
+          <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle light and dark mode" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container dark:hover:bg-dark-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+            <span id="theme-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">dark_mode</span>
+          </button>
+
+          <button id="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-menu" aria-label="Mobile navigation" hidden class="md:hidden border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low px-page-margin py-gutter-md flex flex-col gap-gutter-sm">
+        <a href="Home.html" aria-current="page" class="font-label text-label-lg text-light-primary dark:text-dark-primary py-gutter-xs">Home</a>
+        <a href="./projects/Projects.html" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant py-gutter-xs">Projects</a>
+        <a href="./about/About.html" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant py-gutter-xs">About</a>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-5xl w-full mx-auto px-page-margin py-section flex flex-col gap-section">
+
+      <!-- Concept-Forward Hero -->
+      <section aria-labelledby="hero-heading" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col items-start gap-gutter-md">
+            <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" class="inline-flex items-center gap-gutter-sm rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low px-gutter-md py-gutter-xs font-code text-label-sm uppercase text-light-primary dark:text-dark-primary">
+              <span class="w-2 h-2 rounded-full bg-light-primary dark:bg-dark-primary" aria-hidden="true"></span>
+              PHD STUDENT · UP FAMNIT · AI / XR / HCI
+            </span>
+            <!-- COMPONENT: typography-display -->
+            <h1 id="hero-heading" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance">Karolina Trajkovska</h1>
+          </div>
+
+          <!-- COMPONENT: typography-body -->
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty">I love creating things, from cooking to programming — prototyping and running user studies at the intersection of AI, XR, and HCI.</p>
+
+          <!-- Primary CTA & Secondary Navigation -->
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <!-- COMPONENT: button-primary -->
+            <a href="cv.pdf" download data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary px-gutter-xl py-gutter-md font-label text-label-lg transition-all duration-state-change ease-state-change hover:bg-light-primary-container dark:hover:bg-dark-secondary hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+              <span data-design-text-token="label-lg">Download CV</span>
+            </a>
+
+            <a href="./projects/Projects.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline px-gutter-sm py-gutter-sm">
+              <span data-design-text-token="label-lg">View projects</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <!-- External Profile Links -->
+          <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+            <!-- COMPONENT: button-with-icon -->
+            <a href="#" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface px-gutter-md py-gutter-xs font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">code</span>
+              <span data-design-text-token="label-lg">GitHub</span>
+            </a>
+
+            <a href="#" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface px-gutter-md py-gutter-xs font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">work</span>
+              <span data-design-text-token="label-lg">LinkedIn</span>
+            </a>
+
+            <a href="mailto:[your.email@famnit.upr.si]" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface px-gutter-md py-gutter-xs font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+              <span data-design-text-token="label-lg">Email</span>
+            </a>
+
+            <a href="#" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface px-gutter-md py-gutter-xs font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">school</span>
+              <span data-design-text-token="label-lg">ORCID</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Visual Concept Diagram: Kitchen Lab x Spatial Prototype -->
+        <div class="lg:col-span-5">
+          <figure class="rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-light-outline-variant dark:border-dark-outline-variant pb-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-code text-label-sm text-light-primary dark:text-dark-primary">LAB RECIPE // 01</span>
+              <span data-design-text-token="label-sm" class="font-code text-label-sm text-light-tertiary dark:text-dark-tertiary">AI × XR × HCI</span>
+            </div>
+
+            <svg viewBox="0 0 360 250" class="w-full h-auto text-light-on-surface dark:text-dark-on-surface" role="img" aria-label="Diagram showing the intersection of AI, XR, and HCI around prototyping and user studies, paired with culinary craft.">
+              <defs>
+                <pattern id="lab-dots" width="16" height="16" patternUnits="userSpaceOnUse">
+                  <circle cx="8" cy="8" r="1" fill="currentColor" fill-opacity="0.14"></circle>
+                </pattern>
+              </defs>
+
+              <!-- Tactile cutting-mat dot grid -->
+              <rect x="8" y="8" width="344" height="234" rx="8" fill="url(#lab-dots)"></rect>
+
+              <!-- Corner registration marks -->
+              <path d="M20 26V18H28M340 26V18H332M20 224V232H28M340 224V232H332" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" stroke-linecap="round"></path>
+
+              <!-- Subtle coordinate axes -->
+              <line x1="24" y1="125" x2="336" y2="125" stroke="currentColor" stroke-opacity="0.14" stroke-dasharray="3 4"></line>
+              <line x1="180" y1="20" x2="180" y2="230" stroke="currentColor" stroke-opacity="0.14" stroke-dasharray="3 4"></line>
+
+              <!-- Outer spatial orbit -->
+              <circle cx="180" cy="125" r="96" fill="none" stroke="currentColor" stroke-opacity="0.22" stroke-dasharray="6 6" class="orbit-ring"></circle>
+
+              <!-- Three intersecting domain circles with soft tinted fills -->
+              <circle cx="146" cy="98" r="58" class="fill-light-primary dark:fill-dark-primary stroke-light-primary dark:stroke-dark-primary" fill-opacity="0.10" stroke-width="2" stroke-opacity="0.85"></circle>
+              <circle cx="214" cy="98" r="58" class="fill-light-tertiary dark:fill-dark-tertiary stroke-light-tertiary dark:stroke-dark-tertiary" fill-opacity="0.10" stroke-width="2" stroke-opacity="0.85"></circle>
+              <circle cx="180" cy="154" r="58" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.75" stroke-opacity="0.55"></circle>
+
+              <!-- Center Prototype Reticle -->
+              <circle cx="180" cy="120" r="24" class="fill-light-surface-container-lowest dark:fill-dark-surface-container-low stroke-light-primary dark:stroke-dark-primary" stroke-width="1.5" stroke-dasharray="3 3"></circle>
+              <circle cx="180" cy="120" r="14" class="fill-light-primary dark:fill-dark-primary" fill-opacity="0.2"></circle>
+              <circle cx="180" cy="120" r="5" class="fill-light-primary dark:fill-dark-primary"></circle>
+
+              <!-- Domain Labels -->
+              <text x="112" y="72" text-anchor="middle" class="fill-light-primary dark:fill-dark-primary font-code" font-size="13" font-weight="700">AI</text>
+              <text x="248" y="72" text-anchor="middle" class="fill-light-tertiary dark:fill-dark-tertiary font-code" font-size="13" font-weight="700">XR</text>
+              <text x="180" y="196" text-anchor="middle" fill="currentColor" class="font-code" font-size="13" font-weight="700">HCI</text>
+              <text x="180" y="106" text-anchor="middle" fill="currentColor" class="font-code" font-size="9" font-weight="600" opacity="0.85">PROTOTYPE</text>
+
+              <!-- Playful lab/kitchen coordinate markers -->
+              <text x="32" y="38" fill="currentColor" class="font-code" font-size="8.5" opacity="0.55">60 FPS</text>
+              <text x="328" y="220" text-anchor="end" fill="currentColor" class="font-code" font-size="8.5" opacity="0.55">USER STUDY // N=?</text>
+            </svg>
+
+            <figcaption class="border-t border-light-outline-variant dark:border-dark-outline-variant pt-gutter-sm flex flex-col gap-gutter-xs">
+              <p data-design-text-token="code-sm" class="font-code text-code-sm text-light-on-surface dark:text-dark-on-surface">
+                <span class="text-light-primary dark:text-dark-primary">METHOD:</span> Prototype → User Study → Iterate
+              </p>
+              <p data-design-text-token="code-sm" class="font-code text-code-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-balance">
+                <span class="text-light-tertiary dark:text-dark-tertiary">CRAFT:</span> Cooking &amp; writing code
+              </p>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Highlights Section -->
+      <section aria-labelledby="highlights-heading" class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between gap-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant pb-gutter-sm">
+          <h2 id="highlights-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Highlights</h2>
+          <span data-design-text-token="label-sm" class="font-code text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">AT A GLANCE</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- COMPONENT: card-interactive -->
+          <a href="./projects/Projects.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low p-gutter-lg flex flex-col justify-between gap-gutter-md transition-all duration-state-change ease-state-change hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container hover:border-light-primary dark:hover:border-dark-primary hover:-translate-y-0.5">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-code text-label-sm text-light-primary dark:text-dark-primary">FEATURED PROJECT</span>
+                <span class="inline-flex items-center justify-center w-8 h-8 rounded-sm bg-light-surface-container dark:bg-dark-surface-container text-light-primary dark:text-dark-primary" aria-hidden="true">
+                  <span class="material-symbols-outlined text-title-md">science</span>
+                </span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">[Featured project]</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">[One-line summary of what you built and tested in this project.]</p>
+            </div>
+            <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary dark:text-dark-primary">
+              <span data-design-text-token="label-lg">See all projects</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </span>
+          </a>
+
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <p data-design-text-token="label-sm" class="font-code text-label-sm text-light-tertiary dark:text-dark-tertiary">CURRENT FOCUS</p>
+                <span class="inline-flex items-center justify-center w-8 h-8 rounded-sm bg-light-tertiary-container dark:bg-dark-tertiary-container text-light-on-tertiary-container dark:text-dark-on-tertiary-container" aria-hidden="true">
+                  <span class="material-symbols-outlined text-title-md">view_in_ar</span>
+                </span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">[Research focus]</h3>
+            </header>
+            <div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">[One-line note on your PhD work at UP Famnit and upcoming user studies.]</p>
+            </div>
+          </article>
+
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <p data-design-text-token="label-sm" class="font-code text-label-sm text-light-primary dark:text-dark-primary">OUTSIDE THE LAB</p>
+                <span class="inline-flex items-center justify-center w-8 h-8 rounded-sm bg-light-surface-container dark:bg-dark-surface-container text-light-primary dark:text-dark-primary" aria-hidden="true">
+                  <span class="material-symbols-outlined text-title-md">restaurant</span>
+                </span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Cooking &amp; making</h3>
+            </header>
+            <div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-balance">Whether testing a new recipe or a spatial interface, I enjoy building hands-on prototypes.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low transition-colors duration-theme-switch ease-theme-switch">
+      <div class="max-w-5xl mx-auto px-page-margin py-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+        <a href="mailto:[your.email@famnit.upr.si]" class="font-code text-code-sm text-light-primary dark:text-dark-primary hover:underline">
+          <span data-design-text-token="code-sm">[your.email@famnit.upr.si]</span>
+        </a>
+        <p data-design-text-token="label-sm" class="font-code text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          © 2026 Karolina Trajkovska · UP Famnit
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('theme-toggle');
+      var icon = document.getElementById('theme-icon');
+      var menuToggle = document.getElementById('mobile-menu-toggle');
+      var mobileMenu = document.getElementById('mobile-menu');
+
+      function syncThemeIcon() {
+        var isDark = document.documentElement.classList.contains('dark');
+        if (icon) icon.textContent = isDark ? 'light_mode' : 'dark_mode';
+      }
+      syncThemeIcon();
+
+      if (toggle) {
+        toggle.addEventListener('click', function () {
+          var isDark = document.documentElement.classList.toggle('dark');
+          try {
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+          } catch (e) {}
+          syncThemeIcon();
+        });
+      }
+
+      if (menuToggle && mobileMenu) {
+        menuToggle.addEventListener('click', function () {
+          var isHidden = mobileMenu.hasAttribute('hidden');
+          if (isHidden) {
+            mobileMenu.removeAttribute('hidden');
+            menuToggle.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileMenu.setAttribute('hidden', '');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
